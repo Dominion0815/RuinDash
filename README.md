@@ -1,4 +1,6 @@
-# Ruin Dash
+<p align="center"><img src="bilder/icon.png" width="144" alt="App-Icon: der Wächter"></p>
+
+<h1 align="center">Ruin Dash</h1>
 
 3D-Endlosläufer für Android: Flieh vor dem Wächter durch Dschungel, Wüste, Eis und Lava. Springen, rutschen, ausweichen, abbiegen.
 
