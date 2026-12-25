@@ -8,15 +8,17 @@
 
 <p align="center">
   <img src="bilder/menue.jpg" width="240" alt="Startmenü mit Clara und dem Wächter">
+  <img src="bilder/kampf.jpg" width="240" alt="Kampf gegen den Wächter: Prankenhieb ausweichen, Runen sammeln">
   <img src="bilder/dschungel.jpg" width="240" alt="Lauf durch den Dschungeltempel">
-  <img src="bilder/wueste.jpg" width="240" alt="Lauf durch die Wüstenruinen">
   <br>
+  <img src="bilder/wueste.jpg" width="240" alt="Lauf durch die Wüstenruinen">
   <img src="bilder/eis.jpg" width="240" alt="Rutschen unter einem Hindernis im Eistempel">
   <img src="bilder/lava.jpg" width="240" alt="Lauf durch die Lavahöhle">
-  <img src="bilder/kiste.jpg" width="240" alt="Fundkiste vor dem Öffnen">
 </p>
 
 - Vier Welten, sieben Figuren mit Outfits, sieben Kräfte
+- Wächterkampf: ausweichen, Runen sammeln, Truhe gewinnen
+- Eigener Tempel zum Wiederaufbauen
 - Aufträge, Tagesaufgaben, Schätze und Fundkisten
 - Zusammen spielen mit 2 bis 4 Geräten im selben WLAN oder Hotspot
 - 16 Sprachen
