@@ -8,22 +8,24 @@
 
 <p align="center">
   <img src="bilder/menue.jpg" width="180" alt="Startmenü mit Clara und dem Wächter">
-  <img src="bilder/kampf.jpg" width="180" alt="Kampf gegen den Wächter: Prankenhieb ausweichen, Runen sammeln">
+  <img src="bilder/figuren.jpg" width="180" alt="Figuren im Basar: Clara, Ixchel und Bruno">
+  <img src="bilder/kampf.jpg" width="180" alt="Kampf gegen den Wächter der Versunkenen Stadt">
   <img src="bilder/geheimgang.jpg" width="180" alt="Schatzkammer im Geheimgang mit drei Truhen zur Wahl">
-  <img src="bilder/lagune.jpg" width="180" alt="Lauf durch die Versunkene Stadt mit Wasserfällen und Korallen">
-  <img src="bilder/abenteuer.jpg" width="180" alt="Karte des Abenteuers mit Etappen und Sternen">
   <br>
+  <img src="bilder/lagune.jpg" width="180" alt="Lauf durch die Versunkene Stadt mit Wasserfällen und Korallen">
+  <img src="bilder/kristall.jpg" width="180" alt="Lauf durch die Kristallhöhle mit dem Jadegeist">
+  <img src="bilder/wueste.jpg" width="180" alt="Lauf durch die Wüstenruinen mit Nefer">
+  <img src="bilder/lava.jpg" width="180" alt="Lauf durch die Lavahöhle mit Ignis">
+  <br>
+  <img src="bilder/himmel.jpg" width="180" alt="Lauf durch den Himmelstempel mit der Sonnenkrone">
+  <img src="bilder/eis.jpg" width="180" alt="Lauf durch den Eistempel mit Sanna">
   <img src="bilder/winterfest.jpg" width="180" alt="Lauf durch den verschneiten Dschungel beim Winterfest">
   <img src="bilder/dschungel.jpg" width="180" alt="Lauf durch den Dschungeltempel">
-  <img src="bilder/wueste.jpg" width="180" alt="Lauf durch die Wüstenruinen">
-  <img src="bilder/eis.jpg" width="180" alt="Rutschen unter einem Hindernis im Eistempel">
-  <img src="bilder/lava.jpg" width="180" alt="Lauf durch die Lavahöhle">
   <br>
-  <img src="bilder/kristall.jpg" width="180" alt="Lauf durch die Kristallhöhle">
-  <img src="bilder/himmel.jpg" width="180" alt="Lauf durch den Himmelstempel über den Wolken">
   <img src="bilder/wandlauf.jpg" width="180" alt="Wandlauf an einer Mauer über dem Abgrund">
   <img src="bilder/reiten.jpg" width="180" alt="Ritt auf dem Steinwidder">
   <img src="bilder/begleiter.jpg" width="180" alt="Begleiter im Basar">
+  <img src="bilder/abenteuer.jpg" width="180" alt="Karte des Abenteuers mit Etappen und Sternen">
 </p>
 
 - Sieben Welten, jede mit eigenem Wächter
