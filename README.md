@@ -24,8 +24,8 @@
 
 ## Installieren
 
-1. Auf dem Android-Gerät (ab Android 7.0) die Datei `RuinDash-<Version>.apk` unter [Releases](https://github.com/Dominion0815/RuinDash-Releases/releases/latest) herunterladen.
+1. Auf dem Android-Gerät (ab Android 7.0) die Datei `RuinDash-<Version>.apk` unter [Releases](https://github.com/Dominion0815/RuinDash/releases/latest) herunterladen.
 2. Datei öffnen und die Installation aus dieser Quelle erlauben, falls Android danach fragt.
 3. Bei einem Update einfach über die vorhandene App installieren, nicht vorher löschen. So bleibt der Spielstand erhalten.
 
-Was sich geändert hat, steht bei jeder Version unter [Releases](https://github.com/Dominion0815/RuinDash-Releases/releases).
+Was sich geändert hat, steht bei jeder Version unter [Releases](https://github.com/Dominion0815/RuinDash/releases).
