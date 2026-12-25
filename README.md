@@ -27,6 +27,7 @@
 - Eigener Tempel zum Wiederaufbauen
 - Aufträge, Tagesaufgaben, Schätze und Fundkisten
 - Zusammen spielen mit 2 bis 4 Geräten im selben WLAN oder Hotspot
+- Musikbox mit eigenen Liedern zu jedem Fest
 - 16 Sprachen
 - Ohne Werbung und ohne Echtgeld, spielbar ohne Internet
 
