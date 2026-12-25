@@ -11,8 +11,9 @@
   <img src="bilder/kampf.jpg" width="180" alt="Kampf gegen den Wächter: Prankenhieb ausweichen, Runen sammeln">
   <img src="bilder/geheimgang.jpg" width="180" alt="Schatzkammer im Geheimgang mit drei Truhen zur Wahl">
   <img src="bilder/lagune.jpg" width="180" alt="Lauf durch die Versunkene Stadt mit Wasserfällen und Korallen">
-  <img src="bilder/winterfest.jpg" width="180" alt="Lauf durch den verschneiten Dschungel beim Winterfest">
+  <img src="bilder/abenteuer.jpg" width="180" alt="Karte des Abenteuers mit Etappen und Sternen">
   <br>
+  <img src="bilder/winterfest.jpg" width="180" alt="Lauf durch den verschneiten Dschungel beim Winterfest">
   <img src="bilder/dschungel.jpg" width="180" alt="Lauf durch den Dschungeltempel">
   <img src="bilder/wueste.jpg" width="180" alt="Lauf durch die Wüstenruinen">
   <img src="bilder/eis.jpg" width="180" alt="Rutschen unter einem Hindernis im Eistempel">
@@ -20,6 +21,7 @@
 </p>
 
 - Fünf Welten, sieben Figuren mit Outfits, sieben Kräfte
+- Abenteuer mit Geschichte: 30 Etappen in fünf Kapiteln, je drei Sterne
 - Wächterkampf: ausweichen, Runen sammeln, Truhe gewinnen
 - Geheimgänge: dem goldenen Pfeil in die Schatzkammer folgen
 - Eigener Tempel zum Wiederaufbauen
