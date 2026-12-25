@@ -11,6 +11,7 @@
   <img src="bilder/kampf.jpg" width="180" alt="Kampf gegen den Wächter: Prankenhieb ausweichen, Runen sammeln">
   <img src="bilder/geheimgang.jpg" width="180" alt="Schatzkammer im Geheimgang mit drei Truhen zur Wahl">
   <img src="bilder/lagune.jpg" width="180" alt="Lauf durch die Versunkene Stadt mit Wasserfällen und Korallen">
+  <img src="bilder/winterfest.jpg" width="180" alt="Lauf durch den verschneiten Dschungel beim Winterfest">
   <br>
   <img src="bilder/dschungel.jpg" width="180" alt="Lauf durch den Dschungeltempel">
   <img src="bilder/wueste.jpg" width="180" alt="Lauf durch die Wüstenruinen">
