@@ -2,7 +2,7 @@
 
 3D-Endlosläufer für Android: Flieh vor dem Wächter durch Dschungel, Wüste, Eis und Lava. Springen, rutschen, ausweichen, abbiegen.
 
-**[Neueste Version herunterladen](https://github.com/Dominion0815/RuinDash-Releases/releases/latest)**
+**[Neueste Version herunterladen](https://tny.lv/ruindash)**
 
 <p align="center">
   <img src="bilder/menue.jpg" width="240" alt="Startmenü mit Clara und dem Wächter">
