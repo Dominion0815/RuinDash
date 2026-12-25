@@ -2,14 +2,15 @@
 
 <h1 align="center">Ruin Dash</h1>
 
-3D-Endlosläufer für Android: Flieh vor dem Wächter durch Dschungel, Wüste, Eis und Lava. Springen, rutschen, ausweichen, abbiegen.
+3D-Endlosläufer für Android: Flieh vor dem Wächter durch Dschungel, Wüste, eine versunkene Stadt, Eis und Lava. Springen, rutschen, ausweichen, abbiegen.
 
 **[Neueste Version herunterladen](https://tny.lv/ruindash)**
 
 <p align="center">
-  <img src="bilder/menue.jpg" width="240" alt="Startmenü mit Clara und dem Wächter">
-  <img src="bilder/kampf.jpg" width="240" alt="Kampf gegen den Wächter: Prankenhieb ausweichen, Runen sammeln">
-  <img src="bilder/geheimgang.jpg" width="240" alt="Schatzkammer im Geheimgang mit drei Truhen zur Wahl">
+  <img src="bilder/menue.jpg" width="180" alt="Startmenü mit Clara und dem Wächter">
+  <img src="bilder/kampf.jpg" width="180" alt="Kampf gegen den Wächter: Prankenhieb ausweichen, Runen sammeln">
+  <img src="bilder/geheimgang.jpg" width="180" alt="Schatzkammer im Geheimgang mit drei Truhen zur Wahl">
+  <img src="bilder/lagune.jpg" width="180" alt="Lauf durch die Versunkene Stadt mit Wasserfällen und Korallen">
   <br>
   <img src="bilder/dschungel.jpg" width="180" alt="Lauf durch den Dschungeltempel">
   <img src="bilder/wueste.jpg" width="180" alt="Lauf durch die Wüstenruinen">
@@ -17,7 +18,7 @@
   <img src="bilder/lava.jpg" width="180" alt="Lauf durch die Lavahöhle">
 </p>
 
-- Vier Welten, sieben Figuren mit Outfits, sieben Kräfte
+- Fünf Welten, sieben Figuren mit Outfits, sieben Kräfte
 - Wächterkampf: ausweichen, Runen sammeln, Truhe gewinnen
 - Geheimgänge: dem goldenen Pfeil in die Schatzkammer folgen
 - Eigener Tempel zum Wiederaufbauen
