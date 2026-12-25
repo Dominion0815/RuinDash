@@ -2,7 +2,7 @@
 
 <h1 align="center">Ruin Dash</h1>
 
-3D-Endlosläufer für Android: Flieh vor dem Wächter durch Dschungel, Wüste, eine versunkene Stadt, Eis und Lava. Springen, rutschen, ausweichen, abbiegen.
+3D-Endlosläufer für Android: Flieh vor dem Wächter durch Dschungel, Wüste, eine versunkene Stadt, Eis, Lava, Kristallhöhlen und einen Tempel in den Wolken. Springen, rutschen, ausweichen, abbiegen.
 
 **[Neueste Version herunterladen](https://tny.lv/ruindash)**
 
@@ -18,17 +18,28 @@
   <img src="bilder/wueste.jpg" width="180" alt="Lauf durch die Wüstenruinen">
   <img src="bilder/eis.jpg" width="180" alt="Rutschen unter einem Hindernis im Eistempel">
   <img src="bilder/lava.jpg" width="180" alt="Lauf durch die Lavahöhle">
+  <br>
+  <img src="bilder/kristall.jpg" width="180" alt="Lauf durch die Kristallhöhle">
+  <img src="bilder/himmel.jpg" width="180" alt="Lauf durch den Himmelstempel über den Wolken">
+  <img src="bilder/wandlauf.jpg" width="180" alt="Wandlauf an einer Mauer über dem Abgrund">
+  <img src="bilder/reiten.jpg" width="180" alt="Ritt auf dem Steinwidder">
+  <img src="bilder/begleiter.jpg" width="180" alt="Begleiter im Basar">
 </p>
 
-- Fünf Welten, sieben Figuren mit Outfits, sieben Kräfte
-- Abenteuer mit Geschichte: 30 Etappen in fünf Kapiteln, je drei Sterne
+- Sieben Welten, jede mit eigenem Wächter
+- Sieben Figuren mit Outfits, die mit jedem Lauf besser werden
+- Wandlauf, Lianen, Wasserrutschen, Loren und Seilrutschen
+- Begleiter und Reittiere
+- Abenteuer mit Geschichte: 60 Etappen in zwei Teilen, mit Sternen, Kronen und bleibenden Boni
 - Wächterkampf: ausweichen, Runen sammeln, Truhe gewinnen
 - Geheimgänge: dem goldenen Pfeil in die Schatzkammer folgen
 - Eigener Tempel zum Wiederaufbauen
 - Aufträge, Tagesaufgaben, Schätze und Fundkisten
+- Saisons, sieben Feste im Jahr und Erfolge für Wochen und Monate
 - Zusammen spielen mit 2 bis 4 Geräten im selben WLAN oder Hotspot
 - Musikbox mit eigenen Liedern zu jedem Fest
 - 16 Sprachen
+- Bedienung für alle: mit einer Hand, große Schrift, starke Kontraste, ruhiges Tempo
 - Ohne Werbung und ohne Echtgeld, spielbar ohne Internet
 
 ## Installieren
