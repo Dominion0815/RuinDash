@@ -26,6 +26,8 @@
   <img src="bilder/reiten.jpg" width="180" alt="Ritt auf dem Steinwidder">
   <img src="bilder/begleiter.jpg" width="180" alt="Begleiter im Basar">
   <img src="bilder/abenteuer.jpg" width="180" alt="Karte des Abenteuers mit Etappen und Sternen">
+  <img src="bilder/season.jpg" width="180" alt="Season 1 mit Stücken, die es nur dort gibt">
+  <img src="bilder/umkleide.jpg" width="180" alt="Umkleide mit Skins und Stilteilen">
   <br>
   <img src="bilder/kiste.jpg" width="180" alt="Wächtertruhe kurz vor dem Öffnen">
   <img src="bilder/geheimgang.jpg" width="180" alt="Drei Truhen zur Wahl im Geheimgang">
@@ -41,7 +43,8 @@
 - Eigener Tempel zum Wiederaufbauen
 - 42 Schätze, die du aus Bruchstücken zusammensetzt
 - Aufträge, Tagesaufgaben und Fundkisten
-- Saisons, sieben Feste im Jahr und Erfolge für Wochen und Monate
+- Alle drei Monate eine neue Season mit Skin, Begleiter und Stilteil, die es nur dort gibt, dazu acht Feste im Jahr
+- Umkleide mit Skins und Stilteilen für alle Figuren
 - Zusammen spielen mit 2 bis 4 Geräten im selben WLAN oder Hotspot
 - Musikbox mit eigenen Stücken und bekannten alten Melodien zu den Festen
 - 16 Sprachen
