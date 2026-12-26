@@ -26,6 +26,9 @@
   <img src="bilder/reiten.jpg" width="180" alt="Ritt auf dem Steinwidder">
   <img src="bilder/begleiter.jpg" width="180" alt="Begleiter im Basar">
   <img src="bilder/abenteuer.jpg" width="180" alt="Karte des Abenteuers mit Etappen und Sternen">
+  <br>
+  <img src="bilder/kiste.jpg" width="180" alt="Wächtertruhe kurz vor dem Öffnen">
+  <img src="bilder/geheimgang.jpg" width="180" alt="Drei Truhen zur Wahl im Geheimgang">
 </p>
 
 - Sieben Welten, jede mit eigenem Wächter
