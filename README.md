@@ -10,7 +10,7 @@
   <img src="bilder/menue.jpg" width="180" alt="Startmenü mit Clara und dem Wächter">
   <img src="bilder/figuren.jpg" width="180" alt="Figuren im Basar: Clara, Ixchel und Bruno">
   <img src="bilder/kampf.jpg" width="180" alt="Kampf gegen den Wächter der Versunkenen Stadt">
-  <img src="bilder/geheimgang.jpg" width="180" alt="Schatzkammer im Geheimgang mit drei Truhen zur Wahl">
+  <img src="bilder/schaetze.jpg" width="180" alt="Sammlung mit 42 Schätzen, die aus Bruchstücken entstehen">
   <br>
   <img src="bilder/lagune.jpg" width="180" alt="Lauf durch die Versunkene Stadt mit Wasserfällen und Korallen">
   <img src="bilder/kristall.jpg" width="180" alt="Lauf durch die Kristallhöhle mit dem Jadegeist">
@@ -36,7 +36,8 @@
 - Wächterkampf: ausweichen, Runen sammeln, Truhe gewinnen
 - Geheimgänge: dem goldenen Pfeil in die Schatzkammer folgen
 - Eigener Tempel zum Wiederaufbauen
-- Aufträge, Tagesaufgaben, Schätze und Fundkisten
+- 42 Schätze, die du aus Bruchstücken zusammensetzt
+- Aufträge, Tagesaufgaben und Fundkisten
 - Saisons, sieben Feste im Jahr und Erfolge für Wochen und Monate
 - Zusammen spielen mit 2 bis 4 Geräten im selben WLAN oder Hotspot
 - Musikbox mit eigenen Liedern zu jedem Fest
