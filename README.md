@@ -43,7 +43,7 @@
 - Aufträge, Tagesaufgaben und Fundkisten
 - Saisons, sieben Feste im Jahr und Erfolge für Wochen und Monate
 - Zusammen spielen mit 2 bis 4 Geräten im selben WLAN oder Hotspot
-- Musikbox mit eigenen Liedern zu jedem Fest
+- Musikbox mit eigenen Stücken und bekannten alten Melodien zu den Festen
 - 16 Sprachen
 - Bedienung für alle: mit einer Hand, große Schrift, starke Kontraste, ruhiges Tempo
 - Kostenlos und ohne Werbung, spielbar ohne Internet
