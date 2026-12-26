@@ -25,7 +25,6 @@
   <img src="bilder/wandlauf.jpg" width="180" alt="Wandlauf an einer Mauer über dem Abgrund">
   <img src="bilder/reiten.jpg" width="180" alt="Ritt auf dem Steinwidder">
   <img src="bilder/begleiter.jpg" width="180" alt="Begleiter im Basar">
-  <img src="bilder/abenteuer.jpg" width="180" alt="Karte des Abenteuers mit Etappen und Sternen">
   <img src="bilder/season.jpg" width="180" alt="Season 1 mit Stücken, die es nur dort gibt">
   <img src="bilder/umkleide.jpg" width="180" alt="Umkleide mit Skins und Stilteilen">
   <br>
@@ -37,7 +36,6 @@
 - Sieben Figuren mit Outfits, die mit jedem Lauf besser werden
 - Wandlauf, Lianen, Wasserrutschen, Loren und Seilrutschen
 - Begleiter und Reittiere
-- Abenteuer mit Geschichte: 60 Etappen in zwei Teilen, mit Sternen, Kronen und bleibenden Boni
 - Wächterkampf: ausweichen, Runen sammeln, Truhe gewinnen
 - Geheimgänge: dem goldenen Pfeil in die Schatzkammer folgen
 - Eigener Tempel zum Wiederaufbauen
