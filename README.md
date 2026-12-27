@@ -44,3 +44,5 @@
 3. Bei einem Update einfach über die vorhandene App installieren, nicht vorher löschen. So bleibt der Spielstand erhalten.
 
 Was sich geändert hat, steht bei jeder Version unter [Releases](https://github.com/Dominion0815/RuinDash/releases).
+
+[Datenschutz](DATENSCHUTZ.md) · [Impressum](IMPRESSUM.md)
