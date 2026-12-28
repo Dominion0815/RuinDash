@@ -42,7 +42,7 @@ Diese Fassung fragt bei GitHub nach neuen Versionen und lädt sie von dort. GitH
 
 ## Teilen
 
-Teilst du ein Bild, einen Link oder deinen Spielstand als Datei, geht das nur an die App, die du auswählst.
+Teilst du ein Bild oder einen Link, geht das nur an die App, die du auswählst.
 
 ## Berechtigungen
 
@@ -106,7 +106,7 @@ This version asks GitHub for new versions and downloads them from there. GitHub 
 
 ## Sharing
 
-If you share a picture, a link or your saved game as a file, it only goes to the app you choose.
+If you share a picture or a link, it only goes to the app you choose.
 
 ## Permissions
 
