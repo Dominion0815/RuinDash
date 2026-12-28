@@ -22,7 +22,7 @@ Du brauchst kein Konto. Es gibt keine Werbung und keine Auswertung deines Verhal
 
 ## Was auf deinem Gerät gespeichert wird
 
-Spielstand, Einstellungen, der Name, den du für das Spiel mit Freunden eingibst, und bei Käufen die Kennung des Kaufs. Ist die Sicherung deines Android-Geräts eingeschaltet, kann Android diese Daten in deinem Google-Konto sichern. Löschst du das Spiel, sind die Daten auf dem Gerät weg. Eine Sicherung bei Google verwaltest du in den Einstellungen deines Geräts.
+Spielstand, Einstellungen, der Name, den du für das Spiel mit Freunden eingibst, und bei Käufen die Kennung des Kaufs. Ist die Sicherung deines Android-Geräts eingeschaltet, kann Android diese Daten in deinem Google-Konto sichern. In den Optionen kannst du deinen Spielstand jederzeit zurücksetzen. Löschst du das Spiel, sind die Daten auf dem Gerät weg. Eine Sicherung bei Google verwaltest du in den Einstellungen deines Geräts.
 
 ## Zusammen spielen
 
@@ -86,7 +86,7 @@ You do not need an account. There are no ads and no tracking of your behaviour. 
 
 ## What is stored on your device
 
-Your saved game, your settings, the name you enter for playing with friends and, for purchases, the purchase token. If backup is switched on for your Android device, Android can back up this data to your Google account. When you delete the game, the data on the device is gone. You manage a backup at Google in your device settings.
+Your saved game, your settings, the name you enter for playing with friends and, for purchases, the purchase token. If backup is switched on for your Android device, Android can back up this data to your Google account. You can reset your saved game in the options at any time. When you delete the game, the data on the device is gone. You manage a backup at Google in your device settings.
 
 ## Playing together
 
