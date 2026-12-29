@@ -50,7 +50,7 @@
 - Zusammen spielen mit 2 bis 4 Geräten im selben WLAN oder Hotspot
 - Musikbox mit eigenen Stücken und bekannten alten Melodien zu den Festen
 - Deine Reise: Alle gelaufenen Kilometer führen auf der Landkarte von Berlin bis nach Gizeh
-- Widget für den Startbildschirm
+- Fotomodus und Widget für den Startbildschirm
 - 16 Sprachen
 - Bedienung für alle: mit einer Hand, große Schrift, starke Kontraste, ruhiges Tempo
 - Kostenlos und ohne Werbung, spielbar ohne Internet
