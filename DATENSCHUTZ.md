@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-Stand: 27. Dezember 2026
+Stand: 29. Dezember 2026
 
 Gilt für das Android-Spiel „Ruin Dash“.
 
@@ -36,6 +36,10 @@ Dein Spielstand bleibt so lange auf dem Gerät, bis du ihn oder das Spiel lösch
 
 Manche Fassungen des Spiels haben gar keine Käufe, dann gilt dieser Abschnitt nicht. Hat deine Fassung einen Shop aus dem Google Play Store, laufen Käufe über Google Play. Zahlungsdaten bekommt nur Google. Das Spiel erhält die Kennung des Produkts, eine Kaufkennung und die Unterschrift von Google. Damit schaltet es den Kauf frei und stellt ihn wieder her. Die Kauf-Bibliothek von Google kann dabei technische Angaben wie ihre Version und die Android-Version an Google senden. Mehr dazu: https://policies.google.com/privacy
 
+## Bewertung
+
+In den Fassungen aus dem Google Play Store kann nach einem guten Lauf ein Fenster von Google um eine Bewertung bitten. Fenster und Bewertung laufen allein über Google. Das Spiel erfährt nicht, ob und wie du bewertest. Mehr dazu: https://policies.google.com/privacy
+
 ## Fassung von GitHub
 
 Diese Fassung fragt bei GitHub nach neuen Versionen und lädt sie von dort. GitHub erhält dabei die Internetadresse deines Geräts. Mehr dazu: https://docs.github.com/privacy
@@ -46,7 +50,7 @@ Teilst du ein Bild oder einen Link, geht das nur an die App, die du auswählst.
 
 ## Berechtigungen
 
-Internet: für das Spiel im WLAN und, je nach Fassung, für Käufe und Updates. WLAN-Suche: um Mitspieler zu finden. Vibration: für Rückmeldungen im Spiel. Standort, Kontakte, Kamera und Mikrofon werden nicht verwendet.
+Internet: für das Spiel im WLAN und, je nach Fassung, für Käufe und Updates. WLAN-Suche: um Mitspieler zu finden. Vibration: für Rückmeldungen im Spiel. Mitteilungen: nur wenn du in den Optionen die Erinnerung an die Tagestruhe einschaltest. Das Handy zeigt sie dann von selbst, dafür geht nichts ins Internet. Start nach dem Einschalten des Handys: nur damit diese Erinnerung weiter kommt. Standort, Kontakte, Kamera und Mikrofon werden nicht verwendet.
 
 ## Rechtsgrundlage
 
@@ -64,7 +68,7 @@ Du kannst Auskunft, Berichtigung, Löschung, Einschränkung und Übertragung dei
 
 # Privacy policy
 
-Last updated: 27 December 2026
+Last updated: 29 December 2026
 
 Applies to the Android game "Ruin Dash".
 
@@ -100,6 +104,10 @@ Your saved game stays on the device until you delete it or the game. It is kept 
 
 Some versions of the game have no purchases at all; this section does not apply to them. If your version from Google Play has a shop, purchases are handled by Google Play. Only Google receives payment details. The game receives the product ID, a purchase token and Google's signature. It uses them to unlock and restore your purchase. Google's billing library may send technical details such as its version and the Android version to Google. More: https://policies.google.com/privacy
 
+## Rating
+
+In the versions from the Google Play Store, a window from Google may ask for a rating after a good run. The window and your rating are handled by Google alone. The game does not learn whether or how you rate it. More: https://policies.google.com/privacy
+
 ## GitHub version
 
 This version asks GitHub for new versions and downloads them from there. GitHub receives your device's internet address. More: https://docs.github.com/privacy
@@ -110,7 +118,7 @@ If you share a picture or a link, it only goes to the app you choose.
 
 ## Permissions
 
-Internet: for playing over Wi-Fi and, depending on the version, for purchases and updates. Wi-Fi discovery: to find other players. Vibration: for feedback in the game. Location, contacts, camera and microphone are not used.
+Internet: for playing over Wi-Fi and, depending on the version, for purchases and updates. Wi-Fi discovery: to find other players. Vibration: for feedback in the game. Notifications: only if you switch on the daily chest reminder in the options. Your phone then shows it by itself, nothing is sent over the internet. Start after the phone is switched on: only so that this reminder keeps coming. Location, contacts, camera and microphone are not used.
 
 ## Legal basis
 
