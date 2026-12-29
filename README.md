@@ -20,11 +20,12 @@
 
 - Sieben Welten, jede mit eigenem Wächter
 - Sieben Figuren mit Outfits, die mit jedem Lauf besser werden
-- Wandlauf, Lianen, Wasserrutschen, Loren und Seilrutschen
+- Wandlauf, Lianen, Wasserrutschen, Loren, Seilrutschen, Floßfahrten und Gleitflüge
+- Unterwegs: fahrender Händler, Tempelräuber, Rätseltore und Schatzkarten mit 14 Verstecken
 - Begleiter und Reittiere
 - Drei Seltenheitsstufen für Begleiter, Skins, Spuren, Wächter und Schätze: Gewöhnlich, Selten, Legendär
 - Wächterkampf: ausweichen, Runen sammeln, Truhe gewinnen
-- Geheimgänge: dem goldenen Pfeil in die Schatzkammer folgen
+- Geheimgänge: dem Diamantpfeil in die Schatzkammer folgen
 - Eigener Tempel zum Wiederaufbauen
 - 42 Schätze, die du aus Bruchstücken zusammensetzt
 - Aufträge, Tagesaufgaben und Fundkisten
@@ -32,6 +33,8 @@
 - Umkleide mit Skins und Stilteilen für alle Figuren
 - Zusammen spielen mit 2 bis 4 Geräten im selben WLAN oder Hotspot
 - Musikbox mit eigenen Stücken und bekannten alten Melodien zu den Festen
+- Deine Reise: Alle gelaufenen Kilometer führen auf der Landkarte von Berlin bis nach Gizeh
+- Fotomodus und Widget für den Startbildschirm
 - 16 Sprachen
 - Bedienung für alle: mit einer Hand, große Schrift, starke Kontraste, ruhiges Tempo
 - Kostenlos und ohne Werbung, spielbar ohne Internet
