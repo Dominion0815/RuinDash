@@ -54,7 +54,6 @@
 - 16 Sprachen
 - Bedienung für alle: mit einer Hand, große Schrift, starke Kontraste, ruhiges Tempo
 - Kostenlos und ohne Werbung, spielbar ohne Internet
-- Shop zum Ausprobieren: zurzeit eine Simulation, es wird nichts abgebucht
 
 ## Installieren
 
