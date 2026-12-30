@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-Stand: 29. Dezember 2026
+Stand: 30. Dezember 2026
 
 Gilt für das Android-Spiel „Ruin Dash“.
 
@@ -36,6 +36,10 @@ Dein Spielstand bleibt so lange auf dem Gerät, bis du ihn oder das Spiel lösch
 
 Manche Fassungen des Spiels haben gar keine Käufe, dann gilt dieser Abschnitt nicht. Hat deine Fassung einen Shop aus dem Google Play Store, laufen Käufe über Google Play. Zahlungsdaten bekommt nur Google. Das Spiel erhält die Kennung des Produkts, eine Kaufkennung und die Unterschrift von Google. Damit schaltet es den Kauf frei und stellt ihn wieder her. Die Kauf-Bibliothek von Google kann dabei technische Angaben wie ihre Version und die Android-Version an Google senden. Mehr dazu: https://policies.google.com/privacy
 
+## Google Play Spiele
+
+In der Fassung aus dem Google Play Store mit Shop meldet dich Google Play Spiele beim Start an, wenn du es dort eingerichtet hast. Google erhält dann deinen Spielstand mit Einstellungen, Namen im Spiel und Kaufkennungen sowie deine Erfolge. So sind sie auf jedem deiner Geräte da. Das Spiel zeigt dir deinen Namen und dein Level bei Google Play an, ich bekomme beides nicht. Ohne Anmeldung geht nichts davon an Google Play Spiele, und das Spiel funktioniert genauso. Setzt du deinen Spielstand zurück, wird auch der bei Google ersetzt. Ganz löschen kannst du deine Daten in der App „Google Play Spiele“ in den Einstellungen. Mehr dazu: https://policies.google.com/privacy
+
 ## Bewertung
 
 In den Fassungen aus dem Google Play Store kann nach einem guten Lauf ein Fenster von Google um eine Bewertung bitten. Fenster und Bewertung laufen allein über Google. Das Spiel erfährt nicht, ob und wie du bewertest. Mehr dazu: https://policies.google.com/privacy
@@ -68,7 +72,7 @@ Du kannst Auskunft, Berichtigung, Löschung, Einschränkung und Übertragung dei
 
 # Privacy policy
 
-Last updated: 29 December 2026
+Last updated: 30 December 2026
 
 Applies to the Android game "Ruin Dash".
 
@@ -103,6 +107,10 @@ Your saved game stays on the device until you delete it or the game. It is kept 
 ## Purchases
 
 Some versions of the game have no purchases at all; this section does not apply to them. If your version from Google Play has a shop, purchases are handled by Google Play. Only Google receives payment details. The game receives the product ID, a purchase token and Google's signature. It uses them to unlock and restore your purchase. Google's billing library may send technical details such as its version and the Android version to Google. More: https://policies.google.com/privacy
+
+## Google Play Games
+
+In the version with a shop from the Google Play Store, Google Play Games signs you in at launch if you have set it up there. Google then receives your saved game with settings, in-game name and purchase tokens, as well as your achievements. This way they are available on all your devices. The game shows you your Google Play name and level; I receive neither. If you are not signed in, none of this goes to Google Play Games, and the game works just the same. If you reset your progress, the copy at Google is replaced too. You can delete your data completely in the settings of the Google Play Games app. More: https://policies.google.com/privacy
 
 ## Rating
 
