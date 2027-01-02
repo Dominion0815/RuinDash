@@ -57,9 +57,17 @@
 
 ## Installieren
 
+**Mit F-Droid (empfohlen, mit Updates):**
+
+1. In [F-Droid](https://f-droid.org) die Quelle `https://games.cdom.de/fdroid/repo` hinzufügen. Den QR-Code und einen Link dafür gibt es auf [games.cdom.de](https://games.cdom.de/fdroid/).
+2. Ruin Dash suchen und installieren. F-Droid meldet dir danach jede neue Version.
+
+**Als Datei:**
+
 1. Auf dem Android-Gerät (ab Android 7.0) die Datei `RuinDash-<Version>.apk` unter [Releases](https://github.com/Dominion0815/RuinDash/releases/latest) herunterladen.
 2. Datei öffnen und die Installation aus dieser Quelle erlauben, falls Android danach fragt.
-3. Bei einem Update einfach über die vorhandene App installieren, nicht vorher löschen. So bleibt der Spielstand erhalten.
+
+Bei einem Update einfach über die vorhandene App installieren, nicht vorher löschen. So bleibt der Spielstand erhalten. Seit 2.16 sucht das Spiel nicht mehr selbst nach Updates. Beide Wege führen zur selben Datei, du kannst also jederzeit zu F-Droid wechseln.
 
 Was sich geändert hat, steht bei jeder Version unter [Releases](https://github.com/Dominion0815/RuinDash/releases).
 

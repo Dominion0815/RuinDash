@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-Stand: 30. Dezember 2026
+Stand: 2. Januar 2027
 
 Gilt für das Android-Spiel „Ruin Dash“.
 
@@ -30,7 +30,7 @@ Spielstand, Einstellungen, der Name, den du für das Spiel mit Freunden eingibst
 
 ## Schutz, Aufbewahrung und Löschung
 
-Dein Spielstand bleibt so lange auf dem Gerät, bis du ihn oder das Spiel löschst. Er liegt im geschützten Speicher der App, andere Apps kommen dort nicht heran. Verbindungen zu Google und GitHub sind verschlüsselt.
+Dein Spielstand bleibt so lange auf dem Gerät, bis du ihn oder das Spiel löschst. Er liegt im geschützten Speicher der App, andere Apps kommen dort nicht heran. Verbindungen zu Google sind verschlüsselt.
 
 ## Käufe
 
@@ -44,9 +44,9 @@ In der Fassung aus dem Google Play Store mit Shop meldet dich Google Play Spiele
 
 In den Fassungen aus dem Google Play Store kann nach einem guten Lauf ein Fenster von Google um eine Bewertung bitten. Fenster und Bewertung laufen allein über Google. Das Spiel erfährt nicht, ob und wie du bewertest. Mehr dazu: https://policies.google.com/privacy
 
-## Fassung von GitHub
+## Fassung von GitHub und F-Droid
 
-Diese Fassung fragt bei GitHub nach neuen Versionen und lädt sie von dort. GitHub erhält dabei die Internetadresse deines Geräts. Mehr dazu: https://docs.github.com/privacy
+Diese Fassung sucht seit 2.16 nicht mehr selbst nach neuen Versionen und verbindet sich mit keinem Server. Updates lädt die App F-Droid von games.cdom.de oder du selbst von GitHub. Der jeweilige Anbieter erhält dabei die Internetadresse deines Geräts. Mehr dazu: https://games.cdom.de/datenschutz/ und https://docs.github.com/privacy
 
 ## Teilen
 
@@ -54,7 +54,7 @@ Teilst du ein Bild oder einen Link, geht das nur an die App, die du auswählst.
 
 ## Berechtigungen
 
-Internet: für das Spiel im WLAN und, je nach Fassung, für Käufe und Updates. WLAN-Suche: um Mitspieler zu finden. Vibration: für Rückmeldungen im Spiel. Mitteilungen: nur wenn du in den Optionen die Erinnerung an die Tagestruhe einschaltest. Das Handy zeigt sie dann von selbst, dafür geht nichts ins Internet. Start nach dem Einschalten des Handys: nur damit diese Erinnerung weiter kommt. Standort, Kontakte, Kamera und Mikrofon werden nicht verwendet.
+Internet: für das Spiel im WLAN und, in der Fassung aus dem Google Play Store, für Käufe und Google Play Spiele. WLAN-Suche: um Mitspieler zu finden. Vibration: für Rückmeldungen im Spiel. Mitteilungen: nur wenn du in den Optionen die Erinnerung an die Tagestruhe einschaltest. Das Handy zeigt sie dann von selbst, dafür geht nichts ins Internet. Start nach dem Einschalten des Handys: nur damit diese Erinnerung weiter kommt. Standort, Kontakte, Kamera und Mikrofon werden nicht verwendet.
 
 ## Rechtsgrundlage
 
@@ -72,7 +72,7 @@ Du kannst Auskunft, Berichtigung, Löschung, Einschränkung und Übertragung dei
 
 # Privacy policy
 
-Last updated: 30 December 2026
+Last updated: 2 January 2027
 
 Applies to the Android game "Ruin Dash".
 
@@ -102,7 +102,7 @@ When you open or look for a room, the devices connect directly within the same W
 
 ## Security, retention and deletion
 
-Your saved game stays on the device until you delete it or the game. It is kept in the protected storage of the app, which other apps cannot access. Connections to Google and GitHub are encrypted.
+Your saved game stays on the device until you delete it or the game. It is kept in the protected storage of the app, which other apps cannot access. Connections to Google are encrypted.
 
 ## Purchases
 
@@ -116,9 +116,9 @@ In the version with a shop from the Google Play Store, Google Play Games signs y
 
 In the versions from the Google Play Store, a window from Google may ask for a rating after a good run. The window and your rating are handled by Google alone. The game does not learn whether or how you rate it. More: https://policies.google.com/privacy
 
-## GitHub version
+## GitHub and F-Droid version
 
-This version asks GitHub for new versions and downloads them from there. GitHub receives your device's internet address. More: https://docs.github.com/privacy
+Since 2.16 this version no longer looks for new versions itself and does not connect to any server. Updates are downloaded by the F-Droid app from games.cdom.de or by you from GitHub. The provider you use receives your device's internet address. More: https://games.cdom.de/datenschutz/ and https://docs.github.com/privacy
 
 ## Sharing
 
@@ -126,7 +126,7 @@ If you share a picture or a link, it only goes to the app you choose.
 
 ## Permissions
 
-Internet: for playing over Wi-Fi and, depending on the version, for purchases and updates. Wi-Fi discovery: to find other players. Vibration: for feedback in the game. Notifications: only if you switch on the daily chest reminder in the options. Your phone then shows it by itself, nothing is sent over the internet. Start after the phone is switched on: only so that this reminder keeps coming. Location, contacts, camera and microphone are not used.
+Internet: for playing over Wi-Fi and, in the Google Play Store version, for purchases and Google Play Games. Wi-Fi discovery: to find other players. Vibration: for feedback in the game. Notifications: only if you switch on the daily chest reminder in the options. Your phone then shows it by itself, nothing is sent over the internet. Start after the phone is switched on: only so that this reminder keeps coming. Location, contacts, camera and microphone are not used.
 
 ## Legal basis
 
